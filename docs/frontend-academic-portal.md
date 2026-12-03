@@ -23,6 +23,8 @@ La Fase 7.2 extiende el layout y la sesión de la [Fase 7.1](frontend-foundation
 
 PDF.js se carga de forma diferida al visualizar el primer PDF. El worker se empaqueta localmente mediante Vite. La vista renderiza una página en canvas y limita la resolución del lienzo. Incluye navegación, salto a página, zoom entre 50 y 250 %, ajuste al ancho y pantalla completa cuando el navegador lo admite. La información cae debajo del visor en pantallas estrechas y el canvas ampliado desplaza únicamente su contenedor.
 
+En el despliegue Nginx, los assets `.mjs` se sirven explícitamente como `application/javascript` para que Chrome, Firefox y otros navegadores acepten el worker módulo de PDF.js.
+
 Los bytes provienen de `GET /documents/{id}/versions/{number}/download` con Bearer y timeout de dos minutos. El coordinador conserva selección de réplica, failover e integridad SHA-256. Axios recibe el archivo completo como Blob antes de la descarga local. En vista previa se convierte a Uint8Array para PDF.js. Los bytes se mantienen exclusivamente en el componente activo. Al cambiar de versión o salir de la pantalla se abortan las solicitudes y se destruyen las tareas PDF. La URL temporal para guardar el archivo se revoca después de iniciar la descarga y durante el desmontaje si sigue vigente.
 
 El navegador lee `Content-Disposition` a través de CORS, prioriza `filename*` y aplica sanitización y fallback al nombre registrado. Para archivos de otros formatos se ofrece descarga. PDFs dañados o cifrados reciben un mensaje visible. Fallos de réplica o red muestran un estado recuperable. La validación del JWT sigue a cargo del backend.
