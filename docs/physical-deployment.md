@@ -4,9 +4,9 @@
 |---|---|---|---|
 | Angela-Dell-G15-5515 · angela | Ubuntu AMD64 | 172.23.210.142 | Frontend 5173, API 8000, monitor, reparación, reconciliación |
 | IdeaPad-5 · cristian | Ubuntu AMD64 | 172.23.212.21 | PostgreSQL existente 5432, Agroindustria 8006 |
-| bio-phy · bio-phy | Raspberry Pi 4 ARM64 | 172.23.195.111 | node-bio 8001 y node-phy 8002, raspberry-1 |
-| math · math | Raspberry Pi 4 ARM64 | 172.23.193.80 | node-math 8003, raspberry-2 |
-| chem-earth · chem-earth | Raspberry Pi 4 ARM64 | 172.23.203.107 | node-chem 8004 y node-earth 8005, raspberry-3 |
+| bio-phy · bio-phy | Raspberry Pi 4 ARM64 | 172.23.202.159 | node-bio 8001 y node-phy 8002, raspberry-1 |
+| math · math | Raspberry Pi 4 ARM64 | 172.23.193.103 | node-math 8003, raspberry-2 |
+| chem-earth · chem-earth | Raspberry Pi 4 ARM64 | 172.23.193.162 | node-chem 8004 y node-earth 8005, raspberry-3 |
 
 Agroindustria conserva raspberry-4 como identificador de anticolocación. El catálogo físico registra IdeaPad-5 como equipo Ubuntu. Cada nodo nuevo tiene su propio volumen. En las Pi verifica con `uname -m` que el sistema sea AArch64 y dispone de Docker, Compose v2, espacio suficiente y alimentación estable. Construye de forma nativa. Para tarjetas microSD conviene usar SSD para los datos Docker. Los logs de contenedores rotan con tres archivos de hasta 5 MB.
 
@@ -55,7 +55,7 @@ dc run --rm --no-deps --entrypoint python coordinator -m alembic -c backend/alem
 
 Si hay migraciones pendientes, acuerda ventana y respalda y verifica una restauración de prueba antes de ejecutar el mismo comando con `upgrade head`. En una base limpia autorizada, ejecuta después `dc run --rm --no-deps --entrypoint python coordinator -m backend.app.seed`. [Respaldo, restauración y pruebas aisladas](postgresql.md).
 
-2. Inicia los nodos en sus carpetas con `dc up -d --build`. Agro usa **8106 para pruebas paralelas**. Conserva intacto el servicio anterior que ocupa 8006. Para probar el nodo nuevo, usa 8106 también en NODE_AGRO_URL y solo en el catálogo aislado. Para el despliegue definitivo acuerda reutilizar el servicio existente en 8006 tras comprobar sus archivos y tokens, o liberar ese puerto en una ventana autorizada y configurar AGRO_PORT=8006 para el nodo nuevo.
+2. Inicia los nodos en sus carpetas con `dc up -d --build`. El despliegue físico definitivo reutiliza Agro en el puerto **8006**, después de comprobar sus archivos y tokens. Reserva 8106 únicamente para una prueba paralela aislada y no lo registres en el catálogo definitivo.
 
 3. Comprueba desde Angela-Dell `curl -fsS http://IP:PUERTO/health` para cada nodo de la tabla. En el coordinador, revisa el plan antes de aplicarlo.
 
