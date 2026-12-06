@@ -1,0 +1,30 @@
+{
+  "nodes": [
+    {
+      "id": "node-agro",
+      "health": "up"
+    },
+    {
+      "id": "node-bio",
+      "health": "up"
+    },
+    {
+      "id": "node-chem",
+      "health": "up"
+    },
+    {
+      "id": "node-earth",
+      "health": "up"
+    },
+    {
+      "id": "node-math",
+      "health": "up"
+    },
+    {
+      "id": "node-phy",
+      "health": "up"
+    }
+  ],
+  "deficits": 0,
+  "excess": 0
+}

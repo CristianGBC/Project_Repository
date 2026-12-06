@@ -1,0 +1,2 @@
+scenario,metric,rf,documents,verified_replicas,original_bytes,replicated_content_bytes,allocated_content_bytes,content_overhead_percent,scope
+E5,M5,3,100,300,395776000,1187328000,1187328000,200.0,content file blocks only; catalog and Docker layers excluded

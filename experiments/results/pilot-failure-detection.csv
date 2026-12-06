@@ -1,0 +1,2 @@
+run_id,experiment_id,node_id,dry_run,command_started_at,command_finished_at,unavailable_confirmed_at,first_heartbeat_failed_at,down_observed_at,health_changed_at,detection_ms,poll_interval_ms,observation_uncertainty_ms,error
+354d7e48-a202-448e-bdb9-df89cb67d754,E2-PILOT,node-bio,False,2026-12-03T06:20:32.293118Z,2026-12-03T06:20:32.829256Z,2026-12-03T06:20:32.829552Z,,2026-12-03T06:20:35.412560Z,2026-12-03T06:20:35.163734Z,3119.460236,250.0,250.0,

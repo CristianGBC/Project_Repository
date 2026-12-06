@@ -1,0 +1,3 @@
+timestamp_utc,rf,requests,successful,successful_request_rate_percent,mean_latency_ms,median_latency_ms
+2026-12-03T06:20:21.328213Z,1,3,3,100.000000,25.096686,18.118721
+2026-12-03T06:20:21.328345Z,3,3,3,100.000000,17.499952,15.214818

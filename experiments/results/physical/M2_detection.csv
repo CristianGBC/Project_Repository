@@ -1,0 +1,5 @@
+scenario,node,unavailable_confirmed_at,down_at,detection_ms,command_to_down_observed_ms,poll_uncertainty_ms,method
+E2,node-math,2026-12-06T05:05:25.143209Z,2026-12-06 00:05:35.070240-05:00,9927.030999999999,11555.926108001586,500,stop completion bounds unavailability; DOWN persisted timestamp; clocks local client and PostgreSQL
+E3-r1,node-math,2026-12-06T05:05:49.274765Z,2026-12-06 00:06:00.733699-05:00,11458.934,13040.837184998963,500,stop completion bounds unavailability; DOWN persisted timestamp; clocks local client and PostgreSQL
+E3-r2,node-math,2026-12-06T05:08:55.030172Z,2026-12-06 00:09:08.376315-05:00,13346.143,14979.98817000007,500,stop completion bounds unavailability; DOWN persisted timestamp; clocks local client and PostgreSQL
+E3-r3,node-math,2026-12-06T05:11:32.351548Z,2026-12-06 00:11:43.750145-05:00,11398.597,13055.649075000474,500,stop completion bounds unavailability; DOWN persisted timestamp; clocks local client and PostgreSQL

@@ -1,0 +1,6 @@
+scenario,status,evidence,conclusion
+E1,observed_pilot,"RF1/RF3, 3 successful downloads each; 100 KiB",Normal retrieval succeeded; sample is descriptive only
+E2,partially_observed,RF3 3/3 during one node failure; detection pilot and historical,RF3 failover worked; RF1 failure outcome remains theoretical
+E3,observed_pilot_and_historical,Accessible RF restored plus four historical repair timings,Automatic repair restored RF when an integral source and host existed
+E4,theoretical_only,Antiaffinity model across three replica hosts,RF3 tolerates at most two failed replica hosts; not experimentally tested
+E5,partially_observed,Pilot latency/SR and observed/theoretical storage overhead,RF3 added 200% content bytes; no latency superiority claim is justified

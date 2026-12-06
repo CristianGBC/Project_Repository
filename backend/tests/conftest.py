@@ -87,7 +87,10 @@ def coordinator_request(
                 http_client=outgoing_client,
                 session_factory=session_factory,
             )
-            application.dependency_overrides[get_current_principal] = lambda: TEST_PRINCIPAL
+            async def test_principal() -> Principal:
+                return TEST_PRINCIPAL
+
+            application.dependency_overrides[get_current_principal] = test_principal
             if session_factory is not None:
                 try:
                     with session_factory.begin() as session:

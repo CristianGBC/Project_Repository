@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Experimental scenario evidence.}
+\label{tab:scenario-evidence}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llll}
+\hline
+scenario & status & evidence & conclusion \\
+\hline
+E1 & observed\_pilot & RF1/RF3, 3 successful downloads each; 100 KiB & Normal retrieval succeeded; sample is descriptive only \\
+E2 & partially\_observed & RF3 3/3 during one node failure; detection pilot and historical & RF3 failover worked; RF1 failure outcome remains theoretical \\
+E3 & observed\_pilot\_and\_historical & Accessible RF restored plus four historical repair timings & Automatic repair restored RF when an integral source and host existed \\
+E4 & theoretical\_only & Antiaffinity model across three replica hosts & RF3 tolerates at most two failed replica hosts; not experimentally tested \\
+E5 & partially\_observed & Pilot latency/SR and observed/theoretical storage overhead & RF3 added 200\% content bytes; no latency superiority claim is justified \\
+\hline
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,5 @@
+scenario,metric,rf,evidence_type,original_bytes,replicated_bytes,overhead_percent,source
+E5,M5,1,observed_pilot,102400,102400,0.0,pilot-rf1-overhead.csv
+E5,M5,3,observed_pilot,102400,307200,200.0,pilot-rf3-storage-overhead.csv
+E5,M5,1,theoretical,94986240,94986240,0.0,SO=((RF*S)-S)/S
+E5,M5,3,theoretical,94986240,284958720,200.0,SO=((RF*S)-S)/S

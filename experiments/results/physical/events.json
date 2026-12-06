@@ -1,0 +1,267 @@
+[
+  {
+    "timestamp_utc": "2026-12-06T05:05:23.717128Z",
+    "scenario": "E2",
+    "phase": "stop_command",
+    "node": "node-math",
+    "container_id": "e4c056c8c5d963198adfbb1a3c25d40740d0ad176af1f56095a6ad4626375bbd"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:05:25.143209Z",
+    "scenario": "E2",
+    "phase": "unavailable_after_stop",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:05:23.717100Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:05:35.273036Z",
+    "scenario": "E2",
+    "phase": "down",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:05:23.717100Z",
+    "down_at": "2026-12-06 00:05:35.070240-05:00",
+    "command_to_down_observed_ms": 11555.926108001586,
+    "poll_uncertainty_ms": 500
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:05:48.071775Z",
+    "scenario": "E3-r1",
+    "phase": "stop_command",
+    "node": "node-math",
+    "container_id": "e4c056c8c5d963198adfbb1a3c25d40740d0ad176af1f56095a6ad4626375bbd"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:05:49.274765Z",
+    "scenario": "E3-r1",
+    "phase": "unavailable_after_stop",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:05:48.071755Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:06:01.112600Z",
+    "scenario": "E3-r1",
+    "phase": "down",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:05:48.071755Z",
+    "down_at": "2026-12-06 00:06:00.733699-05:00",
+    "command_to_down_observed_ms": 13040.837184998963,
+    "poll_uncertainty_ms": 500
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:07:56.457306Z",
+    "scenario": "E3-r1",
+    "phase": "rf_restored",
+    "failure_to_rf_ms": 128385.51504199859,
+    "down_to_rf_ms": 115723.574,
+    "replicas": [
+      {
+        "node": "node-bio",
+        "host": "raspberry-1"
+      },
+      {
+        "node": "node-math",
+        "host": "raspberry-2"
+      },
+      {
+        "node": "node-chem",
+        "host": "raspberry-3"
+      },
+      {
+        "node": "node-agro",
+        "host": "raspberry-4"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:08:53.836591Z",
+    "scenario": "E3-r2",
+    "phase": "stop_command",
+    "node": "node-math",
+    "container_id": "e4c056c8c5d963198adfbb1a3c25d40740d0ad176af1f56095a6ad4626375bbd"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:08:55.030172Z",
+    "scenario": "E3-r2",
+    "phase": "unavailable_after_stop",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:08:53.836574Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:09:08.816571Z",
+    "scenario": "E3-r2",
+    "phase": "down",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:08:53.836574Z",
+    "down_at": "2026-12-06 00:09:08.376315-05:00",
+    "command_to_down_observed_ms": 14979.98817000007,
+    "poll_uncertainty_ms": 500
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:10:27.284362Z",
+    "scenario": "E3-r2",
+    "phase": "rf_restored",
+    "failure_to_rf_ms": 93447.75259900052,
+    "down_to_rf_ms": 78908.016,
+    "replicas": [
+      {
+        "node": "node-bio",
+        "host": "raspberry-1"
+      },
+      {
+        "node": "node-math",
+        "host": "raspberry-2"
+      },
+      {
+        "node": "node-chem",
+        "host": "raspberry-3"
+      },
+      {
+        "node": "node-agro",
+        "host": "raspberry-4"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:11:31.126899Z",
+    "scenario": "E3-r3",
+    "phase": "stop_command",
+    "node": "node-math",
+    "container_id": "e4c056c8c5d963198adfbb1a3c25d40740d0ad176af1f56095a6ad4626375bbd"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:11:32.351548Z",
+    "scenario": "E3-r3",
+    "phase": "unavailable_after_stop",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:11:31.126872Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:11:44.182530Z",
+    "scenario": "E3-r3",
+    "phase": "down",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:11:31.126872Z",
+    "down_at": "2026-12-06 00:11:43.750145-05:00",
+    "command_to_down_observed_ms": 13055.649075000474,
+    "poll_uncertainty_ms": 500
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:13:25.544006Z",
+    "scenario": "E3-r3",
+    "phase": "rf_restored",
+    "failure_to_rf_ms": 114417.1104800007,
+    "down_to_rf_ms": 101793.837,
+    "replicas": [
+      {
+        "node": "node-bio",
+        "host": "raspberry-1"
+      },
+      {
+        "node": "node-math",
+        "host": "raspberry-2"
+      },
+      {
+        "node": "node-chem",
+        "host": "raspberry-3"
+      },
+      {
+        "node": "node-agro",
+        "host": "raspberry-4"
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:14:35.727608Z",
+    "scenario": "E4",
+    "phase": "repair_reconciliation_paused"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:14:36.423843Z",
+    "scenario": "E4-1",
+    "phase": "stop_command",
+    "node": "node-bio",
+    "container_id": "d54c2713aefa0b28b836ae9f87a5a484a52b049e9b1b028acd001bc6285e0e96"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:14:37.530085Z",
+    "scenario": "E4-1",
+    "phase": "unavailable_after_stop",
+    "node": "node-bio",
+    "command_started_at": "2026-12-06T05:14:36.423826Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:14:51.745938Z",
+    "scenario": "E4-2",
+    "phase": "stop_command",
+    "node": "node-bio",
+    "container_id": "d54c2713aefa0b28b836ae9f87a5a484a52b049e9b1b028acd001bc6285e0e96"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:14:52.906168Z",
+    "scenario": "E4-2",
+    "phase": "unavailable_after_stop",
+    "node": "node-bio",
+    "command_started_at": "2026-12-06T05:14:51.745912Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:14:53.271151Z",
+    "scenario": "E4-2",
+    "phase": "stop_command",
+    "node": "node-math",
+    "container_id": "e4c056c8c5d963198adfbb1a3c25d40740d0ad176af1f56095a6ad4626375bbd"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:14:54.411091Z",
+    "scenario": "E4-2",
+    "phase": "unavailable_after_stop",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:14:53.271116Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:15:09.527226Z",
+    "scenario": "E4-3",
+    "phase": "stop_command",
+    "node": "node-bio",
+    "container_id": "d54c2713aefa0b28b836ae9f87a5a484a52b049e9b1b028acd001bc6285e0e96"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:15:10.678987Z",
+    "scenario": "E4-3",
+    "phase": "unavailable_after_stop",
+    "node": "node-bio",
+    "command_started_at": "2026-12-06T05:15:09.527200Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:15:11.085203Z",
+    "scenario": "E4-3",
+    "phase": "stop_command",
+    "node": "node-math",
+    "container_id": "e4c056c8c5d963198adfbb1a3c25d40740d0ad176af1f56095a6ad4626375bbd"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:15:12.348721Z",
+    "scenario": "E4-3",
+    "phase": "unavailable_after_stop",
+    "node": "node-math",
+    "command_started_at": "2026-12-06T05:15:11.085167Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:15:12.829916Z",
+    "scenario": "E4-3",
+    "phase": "stop_command",
+    "node": "node-agro",
+    "container_id": "11894801d29063a1b097bb5f38d5f1750623abcd3077f1e3f36adc514d5ded69"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:15:13.758614Z",
+    "scenario": "E4-3",
+    "phase": "unavailable_after_stop",
+    "node": "node-agro",
+    "command_started_at": "2026-12-06T05:15:12.829897Z"
+  },
+  {
+    "timestamp_utc": "2026-12-06T05:15:29.467127Z",
+    "scenario": "FINAL",
+    "phase": "baseline_restored"
+  }
+]

@@ -1,0 +1,2 @@
+timestamp_utc,experiment_id,original_bytes,catalog_bytes,physical_verified_bytes,filesystem_bytes,target_replicas,registered_replicas,excess_replicas,catalog_overhead_percent,physical_overhead_percent,filesystem_overhead_percent
+2026-12-03T06:17:54.554287Z,E1-RF1-PILOT,102400,102400,102400,,1,1,0,0.000000,0.000000,

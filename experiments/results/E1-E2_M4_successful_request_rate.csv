@@ -1,0 +1,5 @@
+scenario,metric,condition,rf,evidence_type,requests,successful,rate_percent,source
+E1,M4,RF1 normal,1,observed_pilot,3,3,100.0,pilot-rf1-retrieval.csv
+E1,M4,RF3 normal,3,observed_pilot,3,3,100.0,pilot-rf3-retrieval.csv
+E2,M4,RF3 single-node failure,3,observed_pilot,3,3,100.0,pilot-rf3-failover-retrieval.csv
+E2,M4,RF1 sole replica unavailable,1,theoretical,,,0.0,RF definition; conditional prediction

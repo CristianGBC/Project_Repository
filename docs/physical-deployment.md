@@ -2,11 +2,11 @@
 
 | Equipo y usuario | Arquitectura | Dirección | Servicios y puertos |
 |---|---|---|---|
-| Angela-Dell-G15-5515 · angela | Ubuntu AMD64 | 172.23.210.142 | Frontend 5173, API 8000, monitor, reparación, reconciliación |
-| IdeaPad-5 · cristian | Ubuntu AMD64 | 172.23.212.21 | PostgreSQL existente 5432, Agroindustria 8006 |
-| bio-phy · bio-phy | Raspberry Pi 4 ARM64 | 172.23.202.159 | node-bio 8001 y node-phy 8002, raspberry-1 |
-| math · math | Raspberry Pi 4 ARM64 | 172.23.193.103 | node-math 8003, raspberry-2 |
-| chem-earth · chem-earth | Raspberry Pi 4 ARM64 | 172.23.193.162 | node-chem 8004 y node-earth 8005, raspberry-3 |
+| Angela-Dell-G15-5515 · angela | Ubuntu AMD64 | 192.168.1.34 | Frontend 5173, API 8000, monitor, reparación, reconciliación |
+| IdeaPad-5 · cristian | Ubuntu AMD64 | 192.168.1.32 | PostgreSQL existente 5432, Agroindustria 8006 |
+| bio-phy · bio-phy | Raspberry Pi 4 ARM64 | 192.168.1.10 | node-bio 8001 y node-phy 8002, raspberry-1 |
+| math · math | Raspberry Pi 4 ARM64 | 192.168.1.33 | node-math 8003, raspberry-2 |
+| chem-earth · chem-earth | Raspberry Pi 4 ARM64 | 192.168.1.20 | node-chem 8004 y node-earth 8005, raspberry-3 |
 
 Agroindustria conserva raspberry-4 como identificador de anticolocación. El catálogo físico registra IdeaPad-5 como equipo Ubuntu. Cada nodo nuevo tiene su propio volumen. En las Pi verifica con `uname -m` que el sistema sea AArch64 y dispone de Docker, Compose v2, espacio suficiente y alimentación estable. Construye de forma nativa. Para tarjetas microSD conviene usar SSD para los datos Docker. Los logs de contenedores rotan con tres archivos de hasta 5 MB.
 
@@ -32,7 +32,7 @@ dc config --services
 
 En todos los hosts ajusta `BIND_IP` a la interfaz local y configura `STORAGE_INTERNAL_TOKEN` y `REPAIR_INTERNAL_TOKEN` con valores distintos entre sí y coincidentes con los del coordinador físico. Ajusta `MAX_UPLOAD_SIZE_MB` en todos si cambias el límite. Los nodos no reciben credenciales SQL ni JWT.
 
-En Angela-Dell configura `DATABASE_URL` con el driver `postgresql+psycopg`, los datos autorizados de la base y 172.23.212.21:5432. Codifica caracteres especiales de las credenciales en la URL. Genera un `AUTH_JWT_SECRET` independiente de al menos 32 caracteres. Opcionalmente configura los dominios permitidos mediante `AUTH_ALLOWED_EMAIL_DOMAINS`. Conserva RF=3 mediante `REPLICATION_FACTOR`. La limpieza automática de réplicas excedentes está deshabilitada inicialmente. Configura `VITE_API_BASE_URL` con el origen de la API y `CORS_ALLOWED_ORIGINS` con los orígenes exactos desde donde se abre el frontend. Nginx sirve el build con fallback para las rutas de la SPA. El visor PDF y las transferencias pasan por FastAPI. Usa un `DEPLOY_TAG` distinto por versión si necesitas conservar imágenes de rollback.
+En Angela-Dell configura `DATABASE_URL` con el driver `postgresql+psycopg`, los datos autorizados de la base y 192.168.1.32:5432. Codifica caracteres especiales de las credenciales en la URL. Genera un `AUTH_JWT_SECRET` independiente de al menos 32 caracteres. Opcionalmente configura los dominios permitidos mediante `AUTH_ALLOWED_EMAIL_DOMAINS`. Conserva RF=3 mediante `REPLICATION_FACTOR`. La limpieza automática de réplicas excedentes está deshabilitada inicialmente. Configura `VITE_API_BASE_URL` con el origen de la API y `CORS_ALLOWED_ORIGINS` con los orígenes exactos desde donde se abre el frontend. Nginx sirve el build con fallback para las rutas de la SPA. El visor PDF y las transferencias pasan por FastAPI. Usa un `DEPLOY_TAG` distinto por versión si necesitas conservar imágenes de rollback.
 
 Comprueba IP e interferencias entre rutas Docker y 172.23.192.0/18 en cada host.
 
@@ -46,7 +46,7 @@ Si hay solapamiento, acuerda un rango libre con el equipo y configura IPAM para 
 
 ## Orden de arranque y catálogo
 
-1. Mantén PostgreSQL en IdeaPad-5. Desde Angela-Dell, prueba TCP con `nc -vz 172.23.212.21 5432`. Con Compose de coordinador, construye `dc build coordinator frontend` y compara revisiones usando:
+1. Mantén PostgreSQL en IdeaPad-5. Desde Angela-Dell, prueba TCP con `nc -vz 192.168.1.32 5432`. Con Compose de coordinador, construye `dc build coordinator frontend` y compara revisiones usando:
 
 ```bash
 dc run --rm --no-deps --entrypoint python coordinator -m alembic -c backend/alembic.ini current
@@ -66,7 +66,7 @@ dc run --rm --no-deps --entrypoint python coordinator -m backend.app.physical_ca
 
 El comando compara la distribución lógica y cambia direcciones, puertos y la descripción de raspberry-4. Conserva IDs, asociaciones y estados. Si hay referencias y cambia la dirección o el puerto, rechaza la operación. Usa `apply --verified-replicas` únicamente tras verificar la disponibilidad e integridad de las réplicas en el destino y detener las escrituras y workers durante el corte. Los cuatro procesos cargan los destinos del catálogo al arrancar. Las NODE_*_URL del archivo local son la propuesta del comando de administración. Usa `dc restart coordinator health-monitor replica-repair upload-reconciler` después de cambiar el catálogo con la pila activa.
 
-4. En Angela-Dell ejecuta `dc up -d --no-build coordinator frontend`. Revisa `curl -fsS http://172.23.210.142:8000/health`, Swagger en `/docs` y el frontend en `http://172.23.210.142:5173`. Comprueba el listado de nodos y arranca `dc up -d --no-build health-monitor replica-repair upload-reconciler`. No ejecutes duplicados de los workers contra el mismo catálogo. Prueba login, subida, visor, descarga y SHA-256 con datos de ensayo.
+4. En Angela-Dell ejecuta `dc up -d --no-build coordinator frontend`. Revisa `curl -fsS http://192.168.1.34:8000/health`, Swagger en `/docs` y el frontend en `http://192.168.1.34:5173`. Comprueba el listado de nodos y arranca `dc up -d --no-build health-monitor replica-repair upload-reconciler`. No ejecutes duplicados contra el mismo catálogo. Prueba login, subida, visor, descarga y SHA-256 con datos de ensayo.
 
 ## Datos, operación y rollback
 

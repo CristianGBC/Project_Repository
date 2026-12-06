@@ -1,0 +1,230 @@
+{
+  "counts": {
+    "documents": 110,
+    "document_versions": 111,
+    "document_replicas": 333,
+    "physical_hosts": 4
+  },
+  "nodes": [
+    {
+      "id": "node-agro",
+      "health": "up"
+    },
+    {
+      "id": "node-bio",
+      "health": "up"
+    },
+    {
+      "id": "node-chem",
+      "health": "up"
+    },
+    {
+      "id": "node-earth",
+      "health": "up"
+    },
+    {
+      "id": "node-math",
+      "health": "up"
+    },
+    {
+      "id": "node-phy",
+      "health": "up"
+    }
+  ],
+  "deficits": 0,
+  "excess": 0,
+  "preexisting_ids_preserved": true,
+  "reconciliation_jobs": [
+    {
+      "id": "77f4f705-5bba-4000-bcd2-8449b9052dd9",
+      "version_id": "b247d87d-2adf-4c27-9196-9c7383e8537b",
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "8b2ea5b1-40db-4ca8-a863-4fcb62a8c115",
+      "version_id": "9b5b3433-8f03-4806-8e83-b90440b1d706",
+      "status": "completed",
+      "attempts": 2,
+      "last_error": null
+    },
+    {
+      "id": "22745704-4e86-4ff2-88dd-3f771a8adf01",
+      "version_id": "d56a9c18-c69e-4ee4-bdec-779b4f1433d5",
+      "status": "failed",
+      "attempts": 1,
+      "last_error": "no verified source remains"
+    },
+    {
+      "id": "6ffd564c-940a-4b3d-8023-d0bb98ba89dd",
+      "version_id": "6ee3caa4-298e-4f09-95f5-6e2643d67a5a",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "destination reservation conflict"
+    },
+    {
+      "id": "219c98c9-ae15-4134-b0b2-5c94afe07952",
+      "version_id": "f78410cd-a08e-4dde-a481-848b4f5ac1ae",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "27407e7b-4e72-4269-9d62-46ca864d7e7f",
+      "version_id": "3947744c-78dd-4903-942f-792e20fff3eb",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "caf7c1a4-f749-4aab-9c80-ba6c2c6d87e9",
+      "version_id": "5f99beb7-0a33-44b2-9d34-e347a88cf111",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "destination reservation conflict"
+    },
+    {
+      "id": "4676c911-c42a-4ef7-9753-24f6b817c03e",
+      "version_id": "72d50e3a-9446-415c-b874-84d05183e0f1",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "29b3b658-7e31-444c-bc5f-35b6e1e3f753",
+      "version_id": "a5ac7b05-3b14-4370-86c1-af3a62a781e2",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "no eligible destination is currently available"
+    },
+    {
+      "id": "e70db949-c3d7-4e74-bf36-b387a4a93446",
+      "version_id": "65421f0d-3a75-43b4-b593-fcbd818472d9",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "3196f45a-18ec-4461-bbb4-0fdc98daee3f",
+      "version_id": "138614c4-fd23-43e1-8c58-ada870fa180c",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "887d65ed-5bf5-470c-9beb-966327667d83",
+      "version_id": "ddcfa52c-4874-4550-b3a1-6d247f8c8b2f",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "01fc602d-0d63-4268-9bf0-50f661cc9ff5",
+      "version_id": "94a46516-fdc8-4d8a-95a1-3910cf9003c6",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "aee3156d-84b1-42b4-a697-ec3501c53509",
+      "version_id": "b55ddc25-8f30-4786-8ff5-0cfe846c61f1",
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "f1e95cb1-9262-4e93-b469-86d46945bd2b",
+      "version_id": "0f1ccd0d-76c1-46f3-87bb-708d2fa4ebb3",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "cec0b978-2580-48fe-85bd-ccf1f84d41b5",
+      "version_id": "97e4a094-661d-4ea9-b15c-8bf75ef0971a",
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "a4ae058b-5fb7-40f2-952a-fb4076833085",
+      "version_id": "e993d86d-3f42-4917-953c-242e6f53ac87",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "159e8710-f4f5-4438-b7b5-e58a9e57c777",
+      "version_id": "8a1894b3-03ce-4681-84a1-10f3882c0b5f",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "destination reservation conflict"
+    },
+    {
+      "id": "8dcbf111-bae2-4ecc-99a9-0a7ebe59555b",
+      "version_id": "19c644bc-4ca0-433a-890b-cbf682ed6735",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "76cb65e6-8508-4db6-91e7-f0662303ea30",
+      "version_id": "2676b915-e477-439f-830f-f82b443254cf",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "destination reservation conflict"
+    },
+    {
+      "id": "48537f1c-f0a7-4b3f-9f5d-8456380b5a68",
+      "version_id": "90427d06-2ac1-4f8a-bebf-d85d4274302f",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "destination reservation conflict"
+    },
+    {
+      "id": "9d1142fc-d22d-41eb-8ac0-5bd6d17efc4f",
+      "version_id": "6a92d73f-41ff-4e15-bdc2-2b3b5913322f",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "6f66ae16-c327-40aa-97c5-57389e555021",
+      "version_id": "d6906407-e40f-4d74-98f6-3dc3eaa4c8e2",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "destination reservation conflict"
+    },
+    {
+      "id": "392b35b0-e8ee-4368-bbb0-175e99cad59e",
+      "version_id": "73bd246d-468e-482a-ba89-88c53fb44951",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "7e1d04d8-55f6-4e6f-afc9-10aee527aa6a",
+      "version_id": "b2d68259-78b5-4127-ac2b-120b2e0b29e7",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "destination reservation conflict"
+    },
+    {
+      "id": "f518b8f2-2085-4805-87fb-63532e91259c",
+      "version_id": "57d7210d-68c7-4766-8995-cdb8f284f543",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": null
+    },
+    {
+      "id": "103c6558-74f7-402a-af96-1d125ad899d4",
+      "version_id": "e862f3b1-73a2-4a6d-8c1f-80847f61b51f",
+      "status": "completed",
+      "attempts": 1,
+      "last_error": "destination reservation conflict"
+    }
+  ],
+  "alembic": "20261127_07",
+  "rf": 3
+}

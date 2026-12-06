@@ -1,0 +1,3 @@
+scenario,metric,condition,evidence_type,value,unit,source,uncertainty
+E2,M2,Pilot node-bio failure,observed_pilot,3119.460236,ms,pilot-failure-detection.csv,250 ms polling
+E2,M2,Historical monitor node-math,observed_historical,3019,ms,docs/health-monitoring.md,approximately; 1 s cycle

@@ -1,0 +1,2 @@
+run_id,experiment_id,version_id,sample_timestamp_utc,observation_elapsed_ms,failure_to_rf_ms,down_to_rf_ms,repair_grace_seconds,target_replicas,healthy_registered,accessible_replicas,distinct_accessible_hosts,node_down_observed,rf_restored,nodes,hosts,error
+01cda6ed-763e-44cb-ad4a-dbb8d8a10927,E3-PILOT,919de656-ac85-4587-b6e9-6088451f289d,2026-12-03T06:20:48.256635Z,15.862258,15963.517000,13092.901000,4.0,3,4,3,3,True,True,"node-agro,node-chem,node-math","raspberry-2,raspberry-3,raspberry-4",

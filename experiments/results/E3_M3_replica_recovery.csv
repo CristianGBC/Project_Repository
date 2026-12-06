@@ -1,0 +1,7 @@
+scenario,metric,condition,evidence_type,value,unit,source,uncertainty
+E3,M3,Pilot failure to accessible RF3,observed_pilot,15963.517000,ms,pilot-replica-recovery.csv,250 ms polling
+E3,M3,Pilot DOWN to accessible RF3,observed_pilot,13092.901000,ms,pilot-replica-recovery.csv,250 ms polling
+E3,M3,Historical secondary repair,observed_historical,5130,ms,docs/replica-repair.md,timestamps rounded to 10 ms
+E3,M3,Historical origin repair,observed_historical,4530,ms,docs/replica-repair.md,timestamps rounded to 10 ms
+E3,M3,Historical missing replica repair,observed_historical,470,ms,docs/replica-repair.md,approximately
+E3,M3,Historical corrupted replica repair,observed_historical,390,ms,docs/replica-repair.md,approximately
