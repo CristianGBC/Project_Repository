@@ -62,7 +62,7 @@ El catálogo central registra identidad, permisos, metadatos y estados. Los nodo
 - Fase 7.2. Consulta de escuelas y materias, búsqueda paginada, historial, descargas autenticadas y visor PDF con worker local. El E2E de laboratorio valida el visor con failover y compara SHA-256.
 - Fase 7.3. Portal docente con gestión de documentos propios, nuevas versiones, progreso HTTP y seguimiento de reconciliación.
 - Fase 7.4. Administración por escuela o global con cuentas, membresías, catálogos, documentos y auditoría de seguridad.
-- Fase 9 cerrada con consolidación de evidencia disponible. M1–M5 y E1–E5 se documentan usando piloto observado, validaciones E2E históricas y teoría claramente diferenciados. No se ejecutó la campaña física extensiva ni fallos múltiples; los resultados sirven como validación funcional, no como caracterización estadística definitiva.
+- Fase 9: evaluación física RF3 ejecutada el 6 de diciembre de 2026 sobre los contenedores originales. Se publicaron 100 PDF, midieron 117 solicitudes y tres recuperaciones automáticas; E4 produjo fallos reales de lectura al perder las tres fuentes. Los artefactos físicos están separados en experiments/results/physical y experiments/plots/physical. RF1 quedó analítico porque requería recreación; la rotación del token continúa aplazada. El cierre histórico previo se conserva con su alcance original.
 - Pendientes documentados. Panel operativo, despliegue físico Raspberry Pi, HA de PostgreSQL, OAuth, correo, cifrado de archivos y balanceo. RabbitMQ pertenece al prototipo en el estado observado.
 - Validación local de 9.1.6. El bloqueo de Pytest se corrigió haciendo asíncrono el override de autenticación; aprobaron 57 pruebas sin PostgreSQL y 114 seleccionadas con PostgreSQL aislado. El piloto validó RF1/RF3, failover y reparación; no es evidencia final del artículo.
 - Algunas guías de etapas anteriores conservan referencias a RF=1 o revisiones antiguas. Comprueba el head en el código y el estado de la base de destino antes de usar procedimientos históricos.
@@ -86,6 +86,7 @@ El catálogo central registra identidad, permisos, metadatos y estados. Los nodo
 - [Evaluación experimental 9.1](docs/experimental-evaluation.md) para métricas M1–M5, escenarios E1–E5, dataset, CSV y restricciones de seguridad.
 - [Despliegue experimental físico 9.1.6](docs/experimental-physical-deployment.md) para aislamiento, recursos, puertos y ejecución secuencial RF1/RF3.
 - [Resultados experimentales finales](docs/experimental-results.md) y [Results and Discussion](docs/experimental-discussion.md) para CSV, figuras, tablas IEEE, interpretación y limitaciones.
+- [Resultados físicos RF3](docs/experimental-results-physical.md) para la ejecución real, restauración y limitaciones de RF1.
 
 - [Frontend 7.1](docs/frontend-foundation.md) para levantar la SPA, integrar autenticación y ejecutar sus pruebas.
 

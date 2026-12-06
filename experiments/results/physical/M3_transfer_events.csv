@@ -1,0 +1,4 @@
+timestamp_utc,version_id,source_node,destination_node,transfer_ms
+2026-12-06T05:07:55.873511021Z,1452a6ea-1920-4d35-b40d-bdd0404b2ecb,node-agro,node-chem,769.8
+2026-12-06T05:10:25.659522770Z,1452a6ea-1920-4d35-b40d-bdd0404b2ecb,node-agro,node-chem,1137.2
+2026-12-06T05:13:24.443008765Z,1452a6ea-1920-4d35-b40d-bdd0404b2ecb,node-agro,node-chem,2170.9

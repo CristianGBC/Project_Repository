@@ -28,8 +28,8 @@ def expected_title(group: str, file_id: str) -> str:
 
 def validate_manifest(dataset: Path, manifest: dict) -> None:
     files = manifest.get("files")
-    if manifest.get("seed") != 9101 or not isinstance(files, list) or len(files) != 24:
-        raise ExperimentError("El manifiesto debe contener los 24 PDF de la semilla 9101.")
+    if manifest.get("seed") != 9101 or not isinstance(files, list) or len(files) not in (24, 100):
+        raise ExperimentError("El manifiesto debe contener 24 o 100 PDF de la semilla 9101.")
     for item in files:
         source = dataset / item["name"]
         if source.stat().st_size != item["size_bytes"] or sha256_file(source) != item["sha256"]:

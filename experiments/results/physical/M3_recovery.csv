@@ -1,0 +1,4 @@
+scenario,failure_to_rf_ms,down_to_rf_ms,sha256_verified_accessible_hosts
+E3-r1,128385.51504199859,115723.574,3
+E3-r2,93447.75259900052,78908.016,3
+E3-r3,114417.1104800007,101793.837,3

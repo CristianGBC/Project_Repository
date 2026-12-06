@@ -48,18 +48,23 @@ def _pdf(content_size: int, seed: int, label: str) -> bytes:
     raise RuntimeError("No se pudo producir el tamaño PDF exacto.")
 
 
-def generate(output: Path, seed: int) -> dict:
+def generate(output: Path, seed: int, count: int | None = None) -> dict:
     output.mkdir(parents=True, exist_ok=True)
     entries = []
-    for school_index, school in enumerate(SCHOOLS):
-        for size_index, (size_label, size_bytes) in enumerate(SIZES):
-            file_id = f"{school}-{size_label}"
+    if count is not None and (count <= 0 or count % 4):
+        raise ValueError("count debe ser positivo y múltiplo de cuatro")
+    assignments = ([((i // len(SIZES) + i % len(SIZES)) % len(SCHOOLS), i % len(SIZES), i) for i in range(count)] if count is not None
+                   else [(school, size, None) for school in range(len(SCHOOLS)) for size in range(len(SIZES))])
+    for school_index, size_index, index in assignments:
+            school = SCHOOLS[school_index]
+            size_label, size_bytes = SIZES[size_index]
+            file_id = f"{school}-{size_label}" + (f"-{index:03d}" if index is not None else "")
             path = output / f"{file_id}.pdf"
             path.write_bytes(_pdf(size_bytes, seed + school_index * 100 + size_index, file_id))
             entries.append({"file_id": file_id, "school_id": school, "name": path.name,
                             "size_bytes": path.stat().st_size, "sha256": sha256_file(path),
                             "seed": seed, "format": "application/pdf"})
-    manifest = {"seed": seed, "files": entries}
+    manifest = {"dataset_id": f"pdf-{seed}-{len(entries)}", "seed": seed, "files": entries}
     (output / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     return manifest
 
@@ -68,8 +73,9 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=Path("experiments/datasets/generated"))
     parser.add_argument("--seed", type=int, default=9101)
+    parser.add_argument("--count", type=int)
     args = parser.parse_args()
-    manifest = generate(args.output, args.seed)
+    manifest = generate(args.output, args.seed, args.count)
     print(f"generated={len(manifest['files'])} output={args.output}")
 
 

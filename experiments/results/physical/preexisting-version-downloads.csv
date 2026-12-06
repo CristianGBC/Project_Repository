@@ -1,0 +1,12 @@
+version_id,http_status,expected_http_status,integrity_ok
+bde7164a-2670-448a-8dfa-3f93f9a31659,200,200,True
+6c24c2ee-864c-41a2-ac93-c1bcad40f50e,200,200,True
+f66667f6-d071-4b29-9329-401cbfe4ef9e,200,200,True
+37965140-6227-4402-9ac4-45a05fe12ab8,404,404,physical_copies_verified_separately
+c226d0ed-dc0d-4f2c-bd06-3a32187dddce,200,200,True
+52f6935d-e8d2-4831-9cdf-ff4e77307e93,200,200,True
+fe0bd3d5-9518-4a3d-aa42-28e5417305bb,200,200,True
+b99b8a3b-40a8-4d53-80c0-bd17512d8cd2,200,200,True
+eb2c9f8b-a4e0-40b0-9aa8-1f26ea2b10de,200,200,True
+04c7a9c8-88d6-40fb-8090-1721d813d247,200,200,True
+8490d289-9478-4eaf-9c5c-331e76d83537,200,200,True
