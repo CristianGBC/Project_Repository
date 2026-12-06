@@ -6,7 +6,7 @@
 | IdeaPad-5 · cristian | Ubuntu AMD64 | 172.23.212.21 | PostgreSQL existente 5432, Agroindustria 8006 |
 | bio-phy · bio-phy | Raspberry Pi 4 ARM64 | 172.23.202.159 | node-bio 8001 y node-phy 8002, raspberry-1 |
 | math · math | Raspberry Pi 4 ARM64 | 172.23.193.103 | node-math 8003, raspberry-2 |
-| chem-earth · chem-earth | Raspberry Pi 4 ARM64 | 172.23.193.162 | node-chem 8004 y node-earth 8005, raspberry-3 |
+| chem-earth · chem-earth | Raspberry Pi 4 ARM64 | 172.23.200.210 | node-chem 8004 y node-earth 8005, raspberry-3 |
 
 Agroindustria conserva raspberry-4 como identificador de anticolocación. El catálogo físico registra IdeaPad-5 como equipo Ubuntu. Cada nodo nuevo tiene su propio volumen. En las Pi verifica con `uname -m` que el sistema sea AArch64 y dispone de Docker, Compose v2, espacio suficiente y alimentación estable. Construye de forma nativa. Para tarjetas microSD conviene usar SSD para los datos Docker. Los logs de contenedores rotan con tres archivos de hasta 5 MB.
 

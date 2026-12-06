@@ -1,0 +1,23 @@
+{
+  "api_base_url": "http://127.0.0.1:18000",
+  "request_timeout_seconds": 120,
+  "poll_interval_seconds": 0.5,
+  "results_dir": "experiments/results",
+  "credentials": {
+    "email_env": "YACHAYREPO_EXPERIMENT_EMAIL",
+    "password_env": "YACHAYREPO_EXPERIMENT_PASSWORD"
+  },
+  "node_health_urls": {
+    "node-bio": "http://127.0.0.1:18001/health",
+    "node-phy": "http://127.0.0.1:18002/health",
+    "node-math": "http://127.0.0.1:18003/health",
+    "node-chem": "http://127.0.0.1:18004/health",
+    "node-earth": "http://127.0.0.1:18005/health",
+    "node-agro": "http://127.0.0.1:18006/health"
+  },
+  "fault_injection": {
+    "stop_commands": {
+      "node-bio": ["docker", "compose", "stop", "node-bio-test"]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+timestamp_utc,experiment_id,original_bytes,catalog_bytes,physical_verified_bytes,filesystem_bytes,target_replicas,registered_replicas,excess_replicas,catalog_overhead_percent,physical_overhead_percent,filesystem_overhead_percent
+2026-12-03T06:20:21.247583Z,E5-RF3-PILOT,102400,307200,307200,,3,3,0,200.000000,200.000000,

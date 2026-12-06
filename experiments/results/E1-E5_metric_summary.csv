@@ -1,0 +1,4 @@
+scenario,metric,condition,evidence_type,unit,n,mean,median,stddev,minimum,maximum,p95,ci95_low,ci95_high,source,limitation
+E1,M1,RF1 normal,observed_pilot,ms,3,25.096686,18.118721,12.434664,17.718199,39.453137,39.453137,-5.792733,55.986104,pilot-rf1-retrieval.csv,n=3; single-host Docker pilot
+E1,M1,RF3 normal,observed_pilot,ms,3,17.499952,15.214818,4.632537,14.453961,22.831078,22.831078,5.992092,29.007813,pilot-rf3-retrieval.csv,n=3; single-host Docker pilot
+E2,M1,RF3 single-node failure,observed_pilot,ms,3,15.520452,15.232204,0.933724,14.764839,16.564312,16.564312,13.200952,17.839951,pilot-rf3-failover-retrieval.csv,n=3; single-host Docker pilot

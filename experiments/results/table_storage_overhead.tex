@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Storage overhead evidence and theoretical values.}
+\label{tab:storage-overhead}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llllll}
+\hline
+scenario & rf & evidence\_type & original\_bytes & replicated\_bytes & overhead\_percent \\
+\hline
+E5 & 1 & observed\_pilot & 102400 & 102400 & 0.0 \\
+E5 & 3 & observed\_pilot & 102400 & 307200 & 200.0 \\
+E5 & 1 & theoretical & 94986240 & 94986240 & 0.0 \\
+E5 & 3 & theoretical & 94986240 & 284958720 & 200.0 \\
+\hline
+\end{tabular}%
+}
+\end{table}

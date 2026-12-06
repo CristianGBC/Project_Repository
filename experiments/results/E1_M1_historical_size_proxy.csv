@@ -1,0 +1,9 @@
+scenario,metric,size_bytes,mode,n,mean_ms,stddev_ms,minimum_ms,maximum_ms,ci95_low_ms,ci95_high_ms,evidence_type,source
+E1,M1,102400,With JSON Schema,20,15.937491,1.798797,13.609196,21.251160,15.095628,16.779354,observed_historical_proxy,results_100kb.json
+E1,M1,102400,Without predefined schema,20,8.365697,0.908907,7.596850,10.812901,7.940316,8.791079,observed_historical_proxy,results_100kb.json
+E1,M1,10240,With JSON Schema,20,8.230893,1.294855,7.044303,12.153145,7.624882,8.836903,observed_historical_proxy,results_10kb.json
+E1,M1,10240,Without predefined schema,20,8.272213,1.078735,7.378109,11.778692,7.767350,8.777076,observed_historical_proxy,results_10kb.json
+E1,M1,1024,With JSON Schema,20,7.197845,0.968237,6.246586,9.861426,6.744696,7.650994,observed_historical_proxy,results_1kb.json
+E1,M1,1024,Without predefined schema,20,7.727289,0.808024,6.982557,10.225840,7.349122,8.105455,observed_historical_proxy,results_1kb.json
+E1,M1,1048576,With JSON Schema,20,157.665695,38.347530,94.181813,262.560695,139.718498,175.612892,observed_historical_proxy,results_1mb.json
+E1,M1,1048576,Without predefined schema,20,9.781386,2.031478,8.276715,16.182102,8.830625,10.732146,observed_historical_proxy,results_1mb.json

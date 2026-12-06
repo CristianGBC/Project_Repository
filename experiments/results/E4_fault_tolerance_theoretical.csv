@@ -1,0 +1,9 @@
+scenario,metric,rf,failed_replica_hosts,availability_percent,evidence_type,assumption
+E4,M4,1,0,100.0,theoretical,one replica per distinct failed host; coordinator and PostgreSQL available
+E4,M4,3,0,100.0,theoretical,one replica per distinct failed host; coordinator and PostgreSQL available
+E4,M4,1,1,0.0,theoretical,one replica per distinct failed host; coordinator and PostgreSQL available
+E4,M4,3,1,100.0,theoretical,one replica per distinct failed host; coordinator and PostgreSQL available
+E4,M4,1,2,0.0,theoretical,one replica per distinct failed host; coordinator and PostgreSQL available
+E4,M4,3,2,100.0,theoretical,one replica per distinct failed host; coordinator and PostgreSQL available
+E4,M4,1,3,0.0,theoretical,one replica per distinct failed host; coordinator and PostgreSQL available
+E4,M4,3,3,0.0,theoretical,one replica per distinct failed host; coordinator and PostgreSQL available

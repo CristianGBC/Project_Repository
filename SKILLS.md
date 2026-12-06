@@ -48,6 +48,10 @@ python -m backend.app.seed
 
 ## Testing and Validation
 
+Para validar los instrumentos de la Fase 9.1 sin tocar el despliegue físico, ejecuta `python3 -m unittest discover -s experiments/tests -v` y genera el dataset con `python3 -m experiments.scripts.generate_dataset`. Mantén configuraciones `*.local.yaml`, resultados y archivos generados fuera de Git. La inyección de fallos debe permanecer en dry-run salvo autorización explícita y nunca debe dirigirse a `node-agro` en el host compartido con PostgreSQL. Consulta [evaluación experimental](docs/experimental-evaluation.md).
+
+La Fase 9 quedó cerrada sin campaña física extensiva. Regenera exclusivamente los derivados con `MPLCONFIGDIR=/tmp/yachayrepo-matplotlib python3 -m experiments.scripts.consolidate_results`. Conserva los `pilot-*.csv` y JSON históricos como fuentes, etiqueta siempre `observed_pilot`, `observed_historical_proxy` o `theoretical`, y no presentes E4 como medido. Consulta [resultados experimentales](docs/experimental-results.md).
+
 Para pruebas de alcance administrativo y credenciales temporales, sigue [la guía de la Fase 7.4](docs/frontend-administration.md) y usa cuentas del entorno aislado.
 
 Para validar el portal docente con reconciliación, usa el proyecto aislado descrito en [la guía de la Fase 7.3](docs/frontend-professor-portal.md).
